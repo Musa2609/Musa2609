@@ -1,21 +1,17 @@
-<h1 align="center">Hi 👋, I'm Musa Khan</h1>
-<h3 align="center">CS student focused on DSA and open source.</h3>
+<p align="center"><img src="cards/hero.svg" width="100%" alt="Musa Khan. CS student in Delhi exploring algorithms, design and open source." /></p>
 
-- 🌱 I’m currently learning **Data Structures & Algorithms, Git, and open source workflows**
+<p align="center"><a href="https://musa.localplayer.dev/#tech"><img src="cards/engineering.svg" width="32.5%" alt="Engineering" /></a> <a href="https://musa.localplayer.dev/#design"><img src="cards/design.svg" width="32.5%" alt="Design" /></a> <a href="https://leetcode.com/u/musa2609/"><img src="cards/leetcode.svg" width="32.5%" alt="LeetCode" /></a></p>
 
-- 👯 I’m looking to collaborate on **Open source projects**
+<p align="center"><img src="cards/months.svg" width="100%" alt="Monthly contributions: 0-day streak, 43 active days. Busiest day: 11 Sep 2026 / 18." /></p>
 
-- 📫 How to reach me **musadexterz173@gmail.com**
+<p align="center"><a href="https://github.com/Musa2609/iTantra-"><img src="cards/repo-itantra.svg" width="100%" alt="iTantra: Sending speech between devices using sound instead of a network. View repository." /></a></p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/musa khan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="musa khan" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/musa2609" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="musa2609" height="30" width="40" /></a>
-</p>
+<p align="center"><a href="https://github.com/Musa2609/Qure"><img src="cards/repo-qure.svg" width="100%" alt="Qure: Comparing quantum and classical models for early risk screening. View repository." /></a></p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+<p align="center"><a href="https://github.com/Musa2609/CalCount-"><img src="cards/repo-calcount.svg" width="100%" alt="CalCount: A local-first food diary that can log a meal from a photo. View repository." /></a></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=musa2609&show_icons=true&locale=en" alt="musa2609" /></p>
+<p align="center"><a href="https://github.com/Musa2609/Delhi-Door"><img src="cards/repo-delhi-doors.svg" width="100%" alt="Delhi Doors: A 3D glass storefront with a lead pipeline behind the scenes. View repository." /></a></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=musa2609&" alt="musa2609" /></p>
+<p align="center"><a href="https://github.com/Musa2609/beware2"><img src="cards/repo-beware.svg" width="100%" alt="Beware: Tracing a privacy risk score back to the signals that shaped it. View repository." /></a></p>
+
+<p align="center"><a href="https://github.com/Musa2609?tab=overview"><img src="cards/calendar.svg" width="100%" alt="151 contributions from 2025-12-07 through 2026-12-05." /></a></p>
