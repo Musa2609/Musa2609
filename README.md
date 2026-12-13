@@ -14,4 +14,4 @@
 
 <p align="center"><a href="https://github.com/Musa2609/beware2"><img src="cards/repo-beware.svg" width="100%" alt="Beware: Tracing a privacy risk score back to the signals that shaped it. View repository." /></a></p>
 
-<p align="center"><a href="https://github.com/Musa2609?tab=overview"><img src="cards/calendar.svg" width="100%" alt="158 contributions from 2025-12-13 through 2026-12-11." /></a></p>
+<p align="center"><a href="https://github.com/Musa2609?tab=overview"><img src="cards/calendar.svg" width="100%" alt="158 contributions from 2025-12-14 through 2026-12-12." /></a></p>
